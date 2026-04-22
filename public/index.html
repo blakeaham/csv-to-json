@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSV → JSON</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="desktop">
+    <div class="window">
+
+      <!-- Title Bar -->
+      <div class="title-bar">
+        <span class="title-bar-icon">📊</span>
+        <span class="title-bar-text">CSV → JSON Converter</span>
+        <div class="title-bar-buttons">
+          <div class="title-btn">_</div>
+          <div class="title-btn">□</div>
+          <div class="title-btn title-btn-close">×</div>
+        </div>
+      </div>
+
+      <!-- Menu Bar (decorative) -->
+      <div class="menu-bar">
+        <span class="menu-item">File</span>
+        <span class="menu-item">Edit</span>
+        <span class="menu-item">View</span>
+        <span class="menu-item">Help</span>
+      </div>
+
+      <!-- Toolbar -->
+      <div class="toolbar">
+        <button class="toolbar-btn" id="btn-add-row">+ Row</button>
+        <button class="toolbar-btn" id="btn-add-col">+ Col</button>
+        <button class="toolbar-btn" id="btn-clear">Clear</button>
+        <button class="toolbar-btn" id="btn-reset">Reset</button>
+        <div class="toolbar-sep"></div>
+        <button class="toolbar-btn" id="btn-example">Load Example</button>
+        <label class="toolbar-btn" for="file-input">Open CSV…</label>
+        <input type="file" id="file-input" accept=".csv">
+      </div>
+
+      <!-- Two-panel content area -->
+      <div class="content-area">
+
+        <!-- Left: spreadsheet editor -->
+        <div class="panel left-panel">
+          <div class="panel-label">SPREADSHEET EDITOR</div>
+
+          <div class="drop-zone" id="drop-zone">
+            <span>Drop a .csv file anywhere</span>
+          </div>
+
+          <div class="sheet-wrapper">
+            <table id="editor-table">
+              <thead>
+                <tr id="col-header-row">
+                  <th class="corner"></th>
+                </tr>
+              </thead>
+              <tbody id="editor-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="panel-divider"></div>
+
+        <!-- Right: JSON output -->
+        <div class="panel right-panel">
+          <div class="panel-label">JSON OUTPUT</div>
+          <div class="json-wrapper">
+            <pre id="json-output"></pre>
+          </div>
+          <div class="copy-bar">
+            <button class="toolbar-btn" id="btn-copy">Copy JSON</button>
+            <span id="copy-msg"></span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Status bar -->
+      <div class="status-bar">
+        <span class="status-cell" id="status-text">Ready.</span>
+        <span class="status-cell status-right">csv-to-json v1.0 &nbsp;<a href="mailto:returns@ondellrose.com" class="mail-link">✉</a></span>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

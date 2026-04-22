@@ -1,0 +1,12 @@
+{
+  "name": "csv-to-json",
+  "version": "1.0.0",
+  "description": "I hate JSON. I just don't get it. So I made THIS.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
